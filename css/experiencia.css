@@ -11,6 +11,12 @@
   color: #e0e0e0;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+  color: #2371a1;
+}
+
 .experiencia-texto {
   font-size: 1.5rem;
   line-height: 1.33;

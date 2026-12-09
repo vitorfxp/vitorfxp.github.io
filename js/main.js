@@ -1,0 +1,3 @@
+import smoothScroll from "./modules/smooth-scroll.js";
+
+smoothScroll();
